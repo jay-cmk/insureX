@@ -1,0 +1,226 @@
+{
+  "healthInsurance": [
+    {
+      "id": "HDFC_HL_001",
+      "company": "HDFC Life",
+      "planName": "Health Suraksha Gold",
+      "type": "Health Insurance",
+      "premium": 12500,
+      "coverage": 1000000,
+      "rating": 4.8,
+      "features": ["Cashless hospitalization", "Pre-existing disease cover", "Maternity benefits", "Annual health checkup"],
+      "description": "Comprehensive health insurance with extensive coverage and cashless facilities across 10,000+ hospitals.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "ICICI_HL_002",
+      "company": "ICICI Prudential",
+      "planName": "Health Advantage Plus",
+      "type": "Health Insurance",
+      "premium": 13800,
+      "coverage": 1500000,
+      "rating": 4.7,
+      "features": ["Room rent unlimited", "AYUSH treatment", "Critical illness cover", "Restoration benefit"],
+      "description": "Premium health plan with unlimited room rent and comprehensive critical illness coverage.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "MAX_HL_003",
+      "company": "Max Life",
+      "planName": "Health Companion",
+      "type": "Health Insurance",
+      "premium": 11500,
+      "coverage": 800000,
+      "rating": 4.6,
+      "features": ["Lifetime renewability", "No claim bonus", "Day care procedures", "Organ donor expenses"],
+      "description": "Affordable health insurance with lifetime renewability and no claim bonus benefits.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "BAJAJ_HL_004",
+      "company": "Bajaj Allianz",
+      "planName": "Health Guard Gold",
+      "type": "Health Insurance",
+      "premium": 14200,
+      "coverage": 2000000,
+      "rating": 4.9,
+      "features": ["Comprehensive coverage", "Wellness benefits", "International treatment", "Air ambulance"],
+      "description": "Gold standard health insurance with international treatment coverage and air ambulance services.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "TATA_HL_005",
+      "company": "TATA AIA",
+      "planName": "MediCare Prime",
+      "type": "Health Insurance",
+      "premium": 13200,
+      "coverage": 1200000,
+      "rating": 4.5,
+      "features": ["Pre-hospitalization", "Post-hospitalization", "Day care treatment", "Health coach"],
+      "description": "Prime health insurance plan with pre and post hospitalization coverage and health coaching.",
+      "image": "/api/placeholder/200/120"
+    }
+  ],
+  "termInsurance": [
+    {
+      "id": "HDFC_TL_001",
+      "company": "HDFC Life",
+      "planName": "Click 2 Protect Life",
+      "type": "Term Insurance",
+      "premium": 8500,
+      "coverage": 10000000,
+      "rating": 4.8,
+      "features": ["Flexible payout options", "Critical illness rider", "Accidental death benefit", "Premium waiver"],
+      "description": "Comprehensive term life insurance with flexible payout options and critical illness coverage.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "ICICI_TL_002",
+      "company": "ICICI Prudential",
+      "planName": "iProtect Smart",
+      "type": "Term Insurance",
+      "premium": 9200,
+      "coverage": 15000000,
+      "rating": 4.7,
+      "features": ["Life stage options", "Return of premium", "Terminal illness", "Tax benefits"],
+      "description": "Smart term insurance with life stage options and return of premium feature.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "MAX_TL_003",
+      "company": "Max Life",
+      "planName": "Online Term Plan Plus",
+      "type": "Term Insurance",
+      "premium": 7800,
+      "coverage": 8000000,
+      "rating": 4.6,
+      "features": ["Online purchase", "Instant issuance", "Income benefit", "Child support"],
+      "description": "Online term insurance with instant issuance and income benefit rider.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "BAJAJ_TL_004",
+      "company": "Bajaj Allianz",
+      "planName": "eTouch Term",
+      "type": "Term Insurance",
+      "premium": 8900,
+      "coverage": 12000000,
+      "rating": 4.9,
+      "features": ["Digital process", "Quick claim settlement", "Additional riders", "Family income"],
+      "description": "Digital term insurance with quick claim settlement and family income benefit.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "TATA_TL_005",
+      "company": "TATA AIA",
+      "planName": "Sampoorn Raksha",
+      "type": "Term Insurance",
+      "premium": 8100,
+      "coverage": 9000000,
+      "rating": 4.5,
+      "features": ["Comprehensive protection", "Waiver of premium", "Accelerated benefit", "Suicide cover"],
+      "description": "Complete term life protection with waiver of premium and accelerated benefit features.",
+      "image": "/api/placeholder/200/120"
+    }
+  ],
+  "carInsurance": [
+    {
+      "id": "HDFC_CI_001",
+      "company": "HDFC Ergo",
+      "planName": "Comprehensive Car Protect",
+      "type": "Car Insurance",
+      "premium": 12500,
+      "coverage": 0,
+      "rating": 4.8,
+      "features": ["Zero depreciation", "Engine protection", "Roadside assistance", "NCB protection"],
+      "description": "Comprehensive car insurance with zero depreciation and engine protection cover.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "ICICI_CI_002",
+      "company": "ICICI Lombard",
+      "planName": "Private Car Package",
+      "type": "Car Insurance",
+      "premium": 11500,
+      "coverage": 0,
+      "rating": 4.7,
+      "features": ["Personal accident cover", "Third party liability", "Accessories cover", "Return to invoice"],
+      "description": "Complete car insurance package with personal accident cover and return to invoice feature.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "BAJAJ_CI_003",
+      "company": "Bajaj Allianz",
+      "planName": "Car Secure Plus",
+      "type": "Car Insurance",
+      "premium": 13200,
+      "coverage": 0,
+      "rating": 4.9,
+      "features": ["24x7 claims support", "Cashless repairs", "Loss of key", "Consumables cover"],
+      "description": "Premium car insurance with 24x7 claims support and cashless repair network.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "TATA_CI_004",
+      "company": "TATA AIG",
+      "planName": "Auto Secure",
+      "type": "Car Insurance",
+      "premium": 10800,
+      "coverage": 0,
+      "rating": 4.6,
+      "features": ["Emergency expenses", "Medical expenses", "Legal liability", "No claim bonus"],
+      "description": "Secure car insurance with emergency expenses cover and legal liability protection.",
+      "image": "/api/placeholder/200/120"
+    }
+  ],
+  "bikeInsurance": [
+    {
+      "id": "HDFC_BI_001",
+      "company": "HDFC Ergo",
+      "planName": "Two Wheeler Package",
+      "type": "Bike Insurance",
+      "premium": 3200,
+      "coverage": 0,
+      "rating": 4.8,
+      "features": ["Third party cover", "Own damage", "Personal accident", "Theft protection"],
+      "description": "Complete two-wheeler insurance package with theft protection and personal accident cover.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "ICICI_BI_002",
+      "company": "ICICI Lombard",
+      "planName": "Bike Secure",
+      "type": "Bike Insurance",
+      "premium": 2800,
+      "coverage": 0,
+      "rating": 4.7,
+      "features": ["Zero depreciation", "Engine protection", "Roadside assistance", "NCB benefit"],
+      "description": "Secure bike insurance with zero depreciation and engine protection coverage.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "BAJAJ_BI_003",
+      "company": "Bajaj Allianz",
+      "planName": "Two Wheeler Comprehensive",
+      "type": "Bike Insurance",
+      "premium": 3500,
+      "coverage": 0,
+      "rating": 4.9,
+      "features": ["24x7 helpline", "Cashless claims", "Accessories cover", "Return to invoice"],
+      "description": "Comprehensive two-wheeler insurance with 24x7 helpline and cashless claim settlement.",
+      "image": "/api/placeholder/200/120"
+    },
+    {
+      "id": "TATA_BI_004",
+      "company": "TATA AIG",
+      "planName": "Ride Safe",
+      "type": "Bike Insurance",
+      "premium": 2600,
+      "coverage": 0,
+      "rating": 4.6,
+      "features": ["Personal accident", "Third party liability", "Emergency support", "Theft cover"],
+      "description": "Affordable bike insurance with emergency support and comprehensive theft coverage.",
+      "image": "/api/placeholder/200/120"
+    }
+  ]
+}
